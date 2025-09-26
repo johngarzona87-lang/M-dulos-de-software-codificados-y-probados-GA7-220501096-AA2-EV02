@@ -1,0 +1,22 @@
+nbproject/private/
+nbproject/var/
+build/
+dist/
+nbbuild/
+nbdist/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven/Gradle
+target/
+
+# IDEs
+*.iml
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
